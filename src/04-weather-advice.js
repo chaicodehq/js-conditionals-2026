@@ -5,6 +5,7 @@
  * hiking app used by thousands of outdoor enthusiasts. Based on the
  * temperature (in Celsius) and whether it's raining, the app should
  * display helpful advice to hikers.
+ // just checking that do u see the pull requests ?? dont get angry , i am just your student, thankYou
  *
  * Advisory Rules (check in this exact order):
  *   - temp >= 35              → "Too hot for hiking - stay indoors and hydrate"
